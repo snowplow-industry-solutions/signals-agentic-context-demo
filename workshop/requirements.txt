@@ -1,0 +1,5 @@
+snowplow-signals
+
+# To run the notebook locally (VS Code needs ipykernel; `jupyter lab` needs jupyterlab)
+ipykernel
+jupyterlab

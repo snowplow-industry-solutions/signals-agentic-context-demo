@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "snowplow-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://console.snowplowanalytics.com/api/agent/mcp",
+        "--header",
+        "X-Org-Id:",
+        "--header",
+        "X-Api-Key-Id:",
+        "--header",
+        "X-Api-Key:"
+      ]
+    }
+  }
+}
